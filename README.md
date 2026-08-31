@@ -19,5 +19,5 @@ Ce projet a pour objectif d'implémenter et de manipuler des structures de donn�
 ## 🛠️ Technologies utilisées
 
 - **Python** (Programmation orientée objet, manipulation d'ensembles, expressions régulières avec `sp`).
-- **Jupyter Notebook** (`automate_etudiant.ipynb`) pour les TME et les tests unitaires.
+- **Jupyter Notebook** (`Larive_Lisa_Rayane_Yousfi_maths_versionfinale.ipynb`) pour les TME et les tests unitaires.
 - **Graphviz** pour le rendu visuel des graphes d'automates.

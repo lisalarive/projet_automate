@@ -1,6 +1,6 @@
 # Projet étudiant : Automate
 
-Ce dépôt présente un projet universitaire de programmation d'automates finis réalisé en Python dans le cadre du cursus de Licence d'Informatique à Sorbonne Université (Unité d'Enseignement de Mathématiques discrètes - LU2IN005).
+Ce dépôt présente un projet universitaire de programmation d'automates finis réalisé en Python dans le cadre du cursus de Licence d'Informatique à Sorbonne Université (Unité d'Enseignement de Mathématiques discrètes - LU2IN005), réalisé par Lisa Larive et Rayane Yousfi.
 
 ## 🚀 À propos du projet
 
